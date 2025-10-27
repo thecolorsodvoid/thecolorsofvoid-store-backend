@@ -1,8 +1,15 @@
 {
-  "name": "backend",
+  "name": "telegram-file-storage-backend",
+  "version": "1.0.0",
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "dev": "bun --watch index.ts",
+    "start": "bun index.ts",
+    "build": "bun build index.ts --outdir=dist --target=bun",
+    "typecheck": "tsc --noEmit"
+  },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/node": "^24.9.1"
@@ -11,6 +18,7 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "hono": "^4.10.3"
+    "hono": "^4.10.3",
+    "zod": "^4.1.12"
   }
 }
